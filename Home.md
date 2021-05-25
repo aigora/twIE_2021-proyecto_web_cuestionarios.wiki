@@ -19,7 +19,7 @@ Las personalidades eran:
 > Social/Tímido  
 > Egocéntrico/Altruista  
   
-Se realizan 
+Se realizan 30 preguntas con respuestas de "a" y "b", las primeras 15 preguntas en relación con dos personalidades y las otras 15 en relación con las otras. Dependiendo del número de "a" y de "b" que detecte el programa, aparece una de las 8 descripciones( 4 individuales y 4 personalidades "conjuntas") 
 ### 2.Cultura:
 ### 3.Conducir:
 ### 4.Geografía:
