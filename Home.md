@@ -16,10 +16,11 @@ Al ejecutar el programa, esto es lo que se vería:
 ### 1.Personalidad:
 Para el cuestionario de personalidad se buscaron 4 personalidades, opuestas dos a dos, y se escribieron sus debidas preguntas y descripciones, una personalidad por integrante.  
 Las personalidades eran:  
-> Social/Tímido  
-> Egocéntrico/Altruista  
+* Social/Tímido  
+* Egocéntrico/Altruista  
   
-Se realizan 30 preguntas con respuestas de "a" y "b", las primeras 15 preguntas en relación con dos personalidades y las otras 15 en relación con las otras. Dependiendo del número de "a" y de "b" que detecte el programa, aparece una de las 8 descripciones( 4 individuales y 4 personalidades "conjuntas") 
+Se realizan 30 preguntas con respuestas de "a" y "b", las primeras 15 preguntas en relación con dos personalidades y las otras 15 en relación con las otras. Dependiendo del número de "a" y de "b" que detecte el programa, aparece una de las 8 descripciones( 4 individuales y 4 personalidades "conjuntas")
+ 
 ### 2.Cultura:
 ### 3.Conducir:
 ### 4.Geografía:
