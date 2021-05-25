@@ -16,8 +16,8 @@ Esto es lo que se vería al ejecutar el programa:
 ### 1.Personalidad:
 Para el cuestionario de personalidad se buscaron 4 personalidades, opuestas dos a dos, y se escribieron sus debidas preguntas y descripciones, una personalidad por integrante.  
 Las personalidades son:  
-> Social/Tímido  
-> Egocéntrico/Altruista  
+* Social/Tímido  
+* Egocéntrico/Altruista  
   
 Se realizan 30 preguntas de "a" y "b" divididas entre las 4 personalidades, 15 para Social/Tímido y otras 15 para Egocéntrico/Altruista. Dependiendo del numero de "a" o "b" seleccionadas, aparecerá una de 8 personalidades junto a un abreve descripción (4 personalidades en caso de que no coincidan el numero de respuestas para dos personalidades, y otras 4 personalidades "conjuntas")  
 ![2021-05-25 (2)](https://user-images.githubusercontent.com/79969508/119546144-df5a2080-bd93-11eb-9c5e-7b6400d284f5.png)
