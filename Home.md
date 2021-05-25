@@ -9,10 +9,11 @@ Al ejecutar el programa, esto es lo que se veria:
   
 
 ![2021-05-25 (1)](https://user-images.githubusercontent.com/79969508/119541541-cef37700-bd8e-11eb-97cf-04dfb2e34187.png)  
-Tiene para elegir entre 5 cuestionarios diferentes, todos ellos variados:
+  
+## Menú Principal:
 
-## ·Personalidad:
-## ·Cultura:
-## ·Conducir:
-## ·Geografía:
-## ·Deportes:
+### 1.Personalidad:
+### 2.Cultura:
+### 3.Conducir:
+### 4.Geografía:
+### ·5.Deportes:
