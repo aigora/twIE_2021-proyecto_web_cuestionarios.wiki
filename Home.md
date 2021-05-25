@@ -21,7 +21,14 @@ Las personalidades son:
   
 Se realizan 30 preguntas de "a" y "b" divididas entre las 4 personalidades, 15 para Social/Tímido y otras 15 para Egocéntrico/Altruista. Dependiendo del numero de "a" o "b" seleccionadas, aparecerá una de 8 personalidades junto a un abreve descripción (4 personalidades en caso de que no coincidan el numero de respuestas para dos personalidades, y otras 4 personalidades "conjuntas")  
 ![2021-05-25 (2)](https://user-images.githubusercontent.com/79969508/119546144-df5a2080-bd93-11eb-9c5e-7b6400d284f5.png)
-### 2.Cultura:
-### 3.Conducir:
-### 4.Geografía:
-### ·5.Deportes:
+### 2.Cultura:  
+En este cuestionario se ha optado por preguntas de cultura a nivel general, de carácter curioso, que en su mayoría son bastante complicadas.
+### 3.Conducir:  
+Es un cuestionario que simula un examen teórico para el carné de conducir, con 30 preguntas. En este caso unicamente tienes tres oportunidades de fallar  
+entre todas las preguntas, aprobando el test, siempre y cuando el número de aciertos sea como mínimo 27.  
+### 4.Geografía:  
+Consta de 30 preguntas, basadas en su mayoría, en saber la capital de distintos países del mundo. 
+### ·5.Deportes:  
+Este cuestionario se divide en difernetes apartados de 5 preguntas cada uno: el primero trata sobre conocimientos sobre el deporte en general,  
+el segundo sobre Los Juegos Olímpicos, el tercero sobre fútbol en España, el cuarto sobre el tenis, y por último sobre el baloncesto.  
+Son preguntas difíciles que buscan enseñar aspectos no conocidos sobre el deporte.
