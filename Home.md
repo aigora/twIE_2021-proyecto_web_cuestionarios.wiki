@@ -19,7 +19,8 @@ Las personalidades son:
 > Social/Tímido  
 > Egocéntrico/Altruista  
   
-Se realizan 
+Se realizan 30 preguntas de "a" y "b" divididas entre las 4 personalidades, 15 para Social/Tímido y otras 15 para Egocéntrico/Altruista. Dependiendo del numero de "a" o "b" seleccionadas, aparecerá una de 8 personalidades junto a un abreve descripción (4 personalidades en caso de que no coincidan el numero de respuestas para dos personalidades, y otras 4 personalidades "conjuntas")  
+![2021-05-25 (2)](https://user-images.githubusercontent.com/79969508/119546144-df5a2080-bd93-11eb-9c5e-7b6400d284f5.png)
 ### 2.Cultura:
 ### 3.Conducir:
 ### 4.Geografía:
