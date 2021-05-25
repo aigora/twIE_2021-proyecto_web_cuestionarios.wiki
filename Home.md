@@ -1,18 +1,23 @@
 # Bienvenidos a la Web de Cuestionarios variados
 En esta Web podrás realizar diferentes cuestionarios para poner a prueba tus conocimientos sobre diversos temas.  
-El objetivo es observar el nivel de intelecto, como también aprender del tema en cuestión. 
+El objetivo es observar el nivel de intelecto, como también aprender del tema en cuestión.  
+![2021-05-25 (6)](https://user-images.githubusercontent.com/79969508/119556568-7a0c2c80-bd9f-11eb-84ac-021766e20548.png) 
 ## · Funcionamiento de la pagina web
 Como se indica en el diagrama de flujo, lo primero q se ve al iniciar el programa es el menú principal, donde tienes para elegir 6 opciones, 5 cuestionarios y la opción de cerrar el programa.  
  En el programa se han utilizado 2 librerías distintas, `Preguntas.h` y `Soluciones.h`, para organizar todos los cuestionarios.  
-También se han usado varios ficheros individuales para cada cuestionario, dichos ficheros contienen las preguntas, opciones y respuestas correctas.
+También se han usado varios ficheros individuales para cada cuestionario, dichos ficheros contienen las preguntas, opciones y respuestas correctas.  
 
 ![2021-05-25](https://user-images.githubusercontent.com/79969508/119539038-07458600-bd8c-11eb-9b9b-cf0a866c9a8a.png)  
+El codigo de cada cuestionario es bastante similar, usando principalmente funciones `if` y `if - else` e incrementos en las variables para calcular las puntuaciones.  
+![2021-05-25 (7)](https://user-images.githubusercontent.com/79969508/119557318-509fd080-bda0-11eb-9129-c59d45aadedd.png)  
+Aquí se puede ver como ejemplo el codigo usado para el test de personalidad.  
+
+  
+## Menú Principal:  
 Esto es lo que se vería al ejecutar el programa:  
   
 
 ![2021-05-25 (1)](https://user-images.githubusercontent.com/79969508/119541541-cef37700-bd8e-11eb-97cf-04dfb2e34187.png)  
-  
-## Menú Principal:
 
 ### 1.Personalidad:
 Para el cuestionario de personalidad se buscaron 4 personalidades, opuestas dos a dos, y se escribieron sus debidas preguntas y descripciones, una personalidad por integrante.  
@@ -38,7 +43,7 @@ Cada pregunta consta de tres opciones, de manera similar al cuestionario de cult
 ![2021-05-25 (5)](https://user-images.githubusercontent.com/79969508/119555898-ab382d00-bd9e-11eb-8e22-1a5a31f4f43b.png)
 ### 4.Geografía:  
 Consta de 30 preguntas, basadas en su mayoría, en saber la capital de distintos países del mundo.  
-Al igual que en el cuestionario de cultura, es necesaria acertar 15 de las 30 preguntas para poder aprobarlo.
+Al igual que en el cuestionario de cultura, es necesario acertar 15 de las 30 preguntas para poder aprobarlo.
 ### ·5.Deportes:  
 Este cuestionario se divide en diferentes apartados de 5 preguntas cada uno: el primero trata sobre conocimientos sobre el deporte en general,  
 el segundo sobre Los Juegos Olímpicos, el tercero sobre fútbol en España, el cuarto sobre el tenis, y por último sobre el baloncesto.  
