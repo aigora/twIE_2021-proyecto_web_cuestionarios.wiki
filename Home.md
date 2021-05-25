@@ -45,6 +45,13 @@ Cada pregunta consta de tres opciones, de manera similar al cuestionario de cult
 Consta de 30 preguntas, basadas en su mayoría, en saber la capital de distintos países del mundo.  
 Al igual que en el cuestionario de cultura, es necesario acertar 15 de las 30 preguntas para poder aprobarlo.
 ### ·5.Deportes:  
-Este cuestionario se divide en diferentes apartados de 5 preguntas cada uno: el primero trata sobre conocimientos sobre el deporte en general,  
-el segundo sobre Los Juegos Olímpicos, el tercero sobre fútbol en España, el cuarto sobre el tenis, y por último sobre el baloncesto.  
-Son preguntas difíciles que buscan enseñar aspectos no conocidos sobre el deporte.
+Este cuestionario se divide en diferentes apartados de 5 preguntas cada uno:  
+* Deporte General  
+* JJ.OO.  
+* Fútbol Español  
+* Tenis  
+* Baloncesto  
+  
+Son preguntas difíciles que buscan enseñar aspectos no conocidos sobre el deporte. El cuestionario se puntuara de la misma manera que el de cultura o países, necesitando 15 aciertos para aprobar.  
+
+![2021-05-25 (8)](https://user-images.githubusercontent.com/79969508/119558747-1a635080-bda2-11eb-8974-e089191fa50b.png)
